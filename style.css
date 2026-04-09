@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    padding: 100px 20px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+p {
+    color: #cbd5e1;
+}
+
+button {
+    margin-top: 20px;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    background: #3b82f6;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+.chat-box {
+    display: none;
+    margin-top: 40px;
+}
+
+input {
+    padding: 10px;
+    width: 60%;
+    border-radius: 8px;
+    border: none;
+}
+
+.response {
+    margin-top: 20px;
+    color: #22c55e;
+}
